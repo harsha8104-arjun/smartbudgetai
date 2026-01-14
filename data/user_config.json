@@ -1,0 +1,76 @@
+{
+  "category_overrides": {
+    "Uber": "transport",
+    "Walmart": "Groceries",
+    "Insurance": "Insurance",
+    "Electric Bill": "Utilities",
+    "Starbucks": "Food",
+    "Rent": "Rent",
+    "Amazon": "Shopping",
+    "Gym Membership": "Health",
+    "Gas Station": "Utilities",
+    "Salary": "Salary"
+  },
+  "keyword_categories": {
+    "Rent": [
+      "rent",
+      "lease"
+    ],
+    "Groceries": [
+      "walmart",
+      "costco",
+      "kroger",
+      "whole foods",
+      "grocery"
+    ],
+    "Transport": [
+      "uber",
+      "lyft",
+      "gas",
+      "shell",
+      "chevron",
+      "fuel"
+    ],
+    "Coffee/Food": [
+      "starbucks",
+      "chipotle",
+      "mcdonald",
+      "pizza",
+      "restaurant"
+    ],
+    "Utilities": [
+      "electric",
+      "water",
+      "internet",
+      "utility"
+    ],
+    "Shopping": [
+      "amazon",
+      "target",
+      "bestbuy",
+      "flipkart"
+    ],
+    "Health/Fitness": [
+      "gym",
+      "fitness",
+      "pharmacy"
+    ],
+    "Insurance": [
+      "insurance"
+    ],
+    "Income": [
+      "salary",
+      "payroll"
+    ]
+  },
+  "default_budgets_monthly": {
+    "Groceries": 300,
+    "Transport": 120,
+    "Coffee/Food": 100,
+    "Shopping": 200,
+    "Utilities": 180,
+    "Health/Fitness": 80,
+    "Insurance": 150,
+    "Rent": 1200
+  }
+}

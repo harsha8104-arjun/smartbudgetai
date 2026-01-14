@@ -1,0 +1,13 @@
+streamlit>=1.33
+pandas>=2.1
+numpy>=1.26
+plotly>=5.18
+scikit-learn>=1.4
+python-dateutil>=2.9
+openpyxl>=3.1
+groq>=0.11.0
+sentence-transformers>=3.0.1
+faiss-cpu>=1.8.0
+tiktoken>=0.7.0
+
+python-dotenv>=1.0.1
